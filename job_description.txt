@@ -1,0 +1,3 @@
+Software Engineer - Cloud & AI Solutions
+
+A leading tech firm is seeking a talented Software Engineer with strong experience in Cloud Architecture (AWS/Azure) and Agile Methodology. Responsibilities include developing scalable backend services, optimizing data pipelines, and implementing high-availability systems. Must have expertise in Python, data structures, and algorithms. Experience with modern LLMs or Generative AI is a strong plus. The role requires collaboration across cross-functional teams and active participation in sprint planning.
